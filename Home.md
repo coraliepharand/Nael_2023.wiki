@@ -18,14 +18,12 @@ C) ~2.68$
 D) 14.99$
 ![Screenshot_20231114_012947_Amazon Shopping](https://github.com/coraliepharand/Nael_2023/assets/36968442/deb7aa91-d9c9-42e7-990a-33c2d1bbbf60)
 
-https://a.co/d/7ipRrQy
-
+https://a.co/d/fDYKch1
 
 E) 14.99$
 ![Screenshot_20231114_012605_Amazon Shopping](https://github.com/coraliepharand/Nael_2023/assets/36968442/03547f4b-14b0-46de-9a6d-dcc10186b091)
 
-https://a.co/d/fDYKch1
-
+https://a.co/d/7ipRrQy
 
 F) 35.49$
 ![Screenshot_20231114_020605_Amazon Shopping](https://github.com/coraliepharand/Nael_2023/assets/36968442/dfba3a6a-486b-4f31-bb0e-63b2680879b2)
